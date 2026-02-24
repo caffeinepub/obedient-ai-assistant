@@ -1,0 +1,45 @@
+{
+  "kind": "build_request",
+  "title": "Add Android/Mobile Development knowledge to AI assistant",
+  "projectName": "Obedient AI Assistant",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "text": "Expand the local AI response generator in useConversation.ts to include comprehensive knowledge of Android App Development, Mobile Application Development, Kotlin, Java, and Android Studio. The AI should recognize and respond knowledgeably to questions about: Android project structure, Activities, Fragments, Intents, Layouts (XML & Jetpack Compose), RecyclerView, ViewModel, LiveData, Room database, Retrofit, Gradle build system, Android SDK/NDK, AVD emulator, debugging in Android Studio, Kotlin syntax (data classes, coroutines, extension functions, lambdas, null safety), Java basics and OOP concepts, and common Android interview topics.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Ai ko Android App Development aur Mobile Application Development ki puri jankari ho aur Kotlin, Java aur android studio ki knowledge ho"
+        ]
+      },
+      "acceptanceCriteria": [
+        "When the user asks about Android App Development (e.g., 'How to create an Activity?'), the AI returns a detailed, accurate, helpful response.",
+        "When the user asks about Kotlin (e.g., 'What are coroutines?'), the AI responds with a correct explanation and code example.",
+        "When the user asks about Java in the context of Android (e.g., 'How to use AsyncTask?'), the AI provides a relevant answer.",
+        "When the user asks about Android Studio features (e.g., 'How to use the AVD emulator?'), the AI gives step-by-step guidance.",
+        "When the user asks about Mobile Application Development concepts (e.g., 'What is the Activity lifecycle?'), the AI responds accurately.",
+        "Existing pattern-matching responses for greetings, code requests, math, etc. remain unaffected.",
+        "Responses maintain the existing neon/futuristic styling and formatting conventions (bold, lists, code snippets)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or frontend/src/components/ui.",
+    "All AI response logic must remain in the frontend (useConversation.ts) rule-based generator — do not add backend endpoints for this feature.",
+    "Preserve all existing pattern-matching response categories already implemented."
+  ],
+  "nonGoals": [
+    "Integrating a real LLM or external AI API.",
+    "Adding new backend Motoko functions for this feature.",
+    "Supporting languages or frameworks outside of Android/Kotlin/Java/Android Studio.",
+    "Changing the visual theme or chat UI layout."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

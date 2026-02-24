@@ -1,0 +1,27 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add Android/Mobile Development knowledge to AI assistant",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "summary": "Expand the local AI response generator in useConversation.ts to include comprehensive knowledge of Android App Development, Mobile Application Development, Kotlin, Java, and Android Studio",
+      "acceptanceCriteria": [
+        "When the user asks about Android App Development (e.g., 'How to create an Activity?'), the AI returns a detailed, accurate, helpful response.",
+        "When the user asks about Kotlin (e.g., 'What are coroutines?'), the AI responds with a correct explanation and code example.",
+        "When the user asks about Java in the context of Android (e.g., 'How to use AsyncTask?'), the AI provides a relevant answer.",
+        "When the user asks about Android Studio features (e.g., 'How to use the AVD emulator?'), the AI gives step-by-step guidance.",
+        "When the user asks about Mobile Application Development concepts (e.g., 'What is the Activity lifecycle?'), the AI responds accurately.",
+        "Existing pattern-matching responses for greetings, code requests, math, etc. remain unaffected.",
+        "Responses maintain the existing neon/futuristic styling and formatting conventions (bold, lists, code snippets)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useConversation.ts",
+          "operation": "modify",
+          "description": "Extend the local rule-based AI response generator with comprehensive pattern-matching logic for Android/Mobile Development topics. Add detection patterns for Android App Development (Activities, Fragments, Intents, Layouts including XML and Jetpack Compose, RecyclerView, ViewModel, LiveData, Room database, Retrofit, Gradle, Android SDK/NDK, AVD emulator, debugging), Kotlin syntax (data classes, coroutines, extension functions, lambdas, null safety), Java basics and OOP concepts in Android context, and Android Studio features. Implement detailed response templates that include explanations, code examples, and step-by-step guidance while preserving all existing response categories (greetings, code requests, writing, math, etc.). Ensure all new responses follow the existing neon/futuristic formatting conventions (bold text, bullet lists, code snippets with proper styling)."
+        }
+      ]
+    }
+  ]
+}

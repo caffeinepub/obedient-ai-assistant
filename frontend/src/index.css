@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Dark futuristic theme - always dark */
+    --background: 0.1 0 0;
+    --foreground: 0.92 0.02 200;
+
+    --card: 0.14 0.005 220;
+    --card-foreground: 0.92 0.02 200;
+
+    --popover: 0.16 0.005 220;
+    --popover-foreground: 0.92 0.02 200;
+
+    --primary: 0.82 0.18 195;
+    --primary-foreground: 0.08 0 0;
+
+    --secondary: 0.18 0.01 220;
+    --secondary-foreground: 0.85 0.02 200;
+
+    --muted: 0.2 0.01 220;
+    --muted-foreground: 0.55 0.04 210;
+
+    --accent: 0.75 0.2 155;
+    --accent-foreground: 0.08 0 0;
+
+    --destructive: 0.65 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.28 0.04 210;
+    --input: 0.22 0.03 215;
+    --ring: 0.82 0.18 195;
+
+    --neon-cyan: 0.85 0.2 195;
+    --neon-green: 0.82 0.22 155;
+    --neon-cyan-dim: 0.55 0.14 195;
+
+    --chart-1: 0.82 0.18 195;
+    --chart-2: 0.75 0.2 155;
+    --chart-3: 0.7 0.18 270;
+    --chart-4: 0.78 0.19 60;
+    --chart-5: 0.72 0.2 25;
+
+    --sidebar: 0.12 0.005 220;
+    --sidebar-foreground: 0.92 0.02 200;
+    --sidebar-primary: 0.82 0.18 195;
+    --sidebar-primary-foreground: 0.08 0 0;
+    --sidebar-accent: 0.18 0.01 220;
+    --sidebar-accent-foreground: 0.85 0.02 200;
+    --sidebar-border: 0.28 0.04 210;
+    --sidebar-ring: 0.82 0.18 195;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    background-color: oklch(0.1 0 0);
+  }
+
+  html {
+    color-scheme: dark;
+  }
+}
+
+@layer utilities {
+  .font-mono-ai {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  }
+
+  .neon-glow-cyan {
+    box-shadow:
+      0 0 8px oklch(0.85 0.2 195 / 0.5),
+      0 0 20px oklch(0.85 0.2 195 / 0.25),
+      0 0 40px oklch(0.85 0.2 195 / 0.1);
+  }
+
+  .neon-glow-green {
+    box-shadow:
+      0 0 8px oklch(0.82 0.22 155 / 0.5),
+      0 0 20px oklch(0.82 0.22 155 / 0.25),
+      0 0 40px oklch(0.82 0.22 155 / 0.1);
+  }
+
+  .neon-text-cyan {
+    color: oklch(0.85 0.2 195);
+    text-shadow:
+      0 0 8px oklch(0.85 0.2 195 / 0.8),
+      0 0 20px oklch(0.85 0.2 195 / 0.4);
+  }
+
+  .neon-text-green {
+    color: oklch(0.82 0.22 155);
+    text-shadow:
+      0 0 8px oklch(0.82 0.22 155 / 0.8),
+      0 0 20px oklch(0.82 0.22 155 / 0.4);
+  }
+
+  .neon-border-cyan {
+    border-color: oklch(0.85 0.2 195 / 0.6);
+    box-shadow:
+      0 0 6px oklch(0.85 0.2 195 / 0.3),
+      inset 0 0 6px oklch(0.85 0.2 195 / 0.05);
+  }
+
+  .neon-border-green {
+    border-color: oklch(0.82 0.22 155 / 0.6);
+    box-shadow:
+      0 0 6px oklch(0.82 0.22 155 / 0.3),
+      inset 0 0 6px oklch(0.82 0.22 155 / 0.05);
+  }
+
+  .grid-bg {
+    background-image:
+      linear-gradient(oklch(0.85 0.2 195 / 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, oklch(0.85 0.2 195 / 0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .message-enter {
+    animation: messageEnter 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .typing-dot {
+    animation: typingPulse 1.4s ease-in-out infinite;
+  }
+
+  .typing-dot:nth-child(2) {
+    animation-delay: 0.2s;
+  }
+
+  .typing-dot:nth-child(3) {
+    animation-delay: 0.4s;
+  }
+}
+
+@keyframes messageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes typingPulse {
+  0%, 60%, 100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  30% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: oklch(0.12 0.005 220);
+}
+
+::-webkit-scrollbar-thumb {
+  background: oklch(0.85 0.2 195 / 0.4);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.85 0.2 195 / 0.7);
+}

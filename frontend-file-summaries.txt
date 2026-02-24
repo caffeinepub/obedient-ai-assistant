@@ -1,0 +1,10 @@
+{
+  "frontend/src/index.css": "Global dark-theme CSS with OKLCH color tokens, neon cyan/green accent variables, JetBrains Mono + Inter fonts, neon glow utility classes, message entrance animations, typing indicator keyframes, and custom scrollbar styling.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Inter/JetBrains Mono fonts, neon cyan/green color tokens, custom neon box-shadow utilities, and message-enter/pulse-glow/blink keyframe animations.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations — getConversationHistory, addUserMessage, addAssistantMessage, and clearConversation (with error handling for the backend trap bug).",
+  "frontend/src/hooks/useConversation.ts": "Custom hook orchestrating the full conversation flow with an extended client-side AI response generator that now includes comprehensive Android/Mobile Development knowledge — covering Android Studio (AVD, Logcat, Gradle), Kotlin (coroutines, data/sealed classes, null safety, extension functions), Java in Android (threading, OOP), Activity/Fragment lifecycle, Intents, RecyclerView, MVVM/ViewModel/LiveData, Room database, Retrofit, Jetpack Compose, XML layouts, Permissions, Navigation Component, Hilt DI, WorkManager, and Play Store publishing — while preserving all existing response categories.",
+  "frontend/src/components/ChatWindow.tsx": "Scrollable chat window rendering user and AI message bubbles with distinct neon styling, markdown-like bold/list rendering, typing indicator, empty state with suggestions, and auto-scroll to latest message.",
+  "frontend/src/components/ChatInput.tsx": "Auto-resizing textarea input with send button, Enter-to-send support, loading spinner during processing, and neon focus glow styling.",
+  "frontend/src/components/ChatContainer.tsx": "Main chat layout composing ChatWindow and ChatInput, with a toolbar showing message count, refresh button, and a confirmation dialog for clearing the conversation.",
+  "frontend/src/App.tsx": "Root app component with a futuristic dark header (logo + status badges), banner image strip, centered chat area, and footer with caffeine.ai attribution."
+}

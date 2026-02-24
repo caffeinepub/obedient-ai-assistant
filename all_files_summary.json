@@ -1,0 +1,19 @@
+{
+  "backend/main.mo": "Motoko actor defining a conversation history store with methods to add user/assistant messages, retrieve history, and clear the conversation (which traps after clearing).",
+  "feature_evidence.json": "Feature evidence report linking the Android/Mobile development knowledge expansion in useConversation.ts to test requirement REQ-5 with high confidence.",
+  "frontend-file-summaries.txt": "JSON document containing one-line summaries of each frontend source file, describing their roles in styling, hooks, and UI components.",
+  "frontend/index.css": "Tailwind base CSS file defining OKLCH-based CSS custom properties for light and dark theme color tokens including backgrounds, borders, charts, and sidebar colors.",
+  "frontend/index.html": "Minimal HTML entry point titled 'Obedient AI Assistant' that mounts the React app at the #root div via main.tsx.",
+  "frontend/src/App.tsx": "Root React component composing the full page layout with a neon-styled header, banner image, centered ChatContainer, and a footer with caffeine.ai attribution.",
+  "frontend/src/components/ChatContainer.tsx": "Main chat layout component that wires together ChatWindow and ChatInput with a toolbar showing message count, refresh, and a confirmation dialog for clearing the conversation.",
+  "frontend/src/components/ChatInput.tsx": "Auto-resizing textarea input component with Enter-to-send, a neon-styled send button, and a loading spinner shown while the AI is processing.",
+  "frontend/src/components/ChatWindow.tsx": "Scrollable chat window rendering user and AI message bubbles with neon styling, markdown-like bold/list formatting, a typing indicator, and an empty state with suggestions.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and caches an ICP backend actor using the current Internet Identity, invalidating dependent queries whenever the actor changes.",
+  "frontend/src/hooks/useConversation.ts": "Provides a custom React hook for managing chat conversation state, including a large local AI response generator with extensive knowledge of Android/mobile development topics. Integrates with backend query hooks for persisting and retrieving messages.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Implements an Internet Identity authentication context and provider using DFINITY's AuthClient, exposing login/logout state and identity to child components via a React context hook.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for fetching conversation history and mutating it (add user message, add assistant message, clear conversation) via the backend actor.",
+  "frontend/src/index.css": "Global stylesheet that sets up a dark futuristic theme with neon cyan/green OKLCH color variables, Tailwind base/utilities, custom neon glow utility classes, animations, and scrollbar styling.",
+  "frontend/src/main.tsx": "Application entry point that renders the React app wrapped in QueryClientProvider and InternetIdentityProvider, mounting it to the DOM root.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the default theme with custom OKLCH-based color tokens, neon color aliases, custom box shadows, fonts, border radii, and keyframe animations for the futuristic dark UI.",
+  "project_state.json": "Tracks the project's versioned state including a summary, existing implemented features, and new feature requests for the obedient AI assistant app."
+}
